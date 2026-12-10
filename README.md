@@ -12,7 +12,7 @@ The QR is generated from this URL locally; the page does not call an external QR
 
 ## Publish with GitHub Pages
 
-1. Upload `index.html` and `qr-code.png` to the root of the `Sanjog-Pariyar/kanchi-qr-scanner` repository.
+1. Upload `index.html`, `qr-code.png`, and `brand_theme.png` to the root of the `Sanjog-Pariyar/kanchi-qr-scanner` repository.
 2. In the repository, open **Settings → Pages**.
 3. Under **Build and deployment**, select **Deploy from a branch**, choose `main` and `/(root)`, then save.
 4. Once published, visit the URL above and scan-test the QR code.
