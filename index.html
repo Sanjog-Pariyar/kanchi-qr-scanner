@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f2ff">
+    <meta name="description" content="Find Kanchi Store on social media.">
+    <title>Kanchi Store | Social links</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #242039;
+        background: #f5f2ff;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        padding: 32px 16px;
+        display: grid;
+        place-items: center;
+        background:
+          radial-gradient(ellipse at 15% 10%, #e5dcff 0, transparent 38%),
+          radial-gradient(ellipse at 90% 90%, #d8f3ed 0, transparent 35%),
+          #f5f2ff;
+      }
+
+      main {
+        width: min(100%, 440px);
+        padding: 36px 28px 28px;
+        border: 1px solid rgba(72, 57, 117, 0.1);
+        border-radius: 28px;
+        background: rgba(255, 255, 255, 0.92);
+        box-shadow: 0 24px 70px rgba(58, 44, 99, 0.13);
+        text-align: center;
+      }
+
+      .avatar {
+        width: 82px;
+        height: 82px;
+        margin: 0 auto 18px;
+        display: grid;
+        place-items: center;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #7456d8, #a58af2);
+        color: white;
+        font-size: 30px;
+        font-weight: 750;
+        letter-spacing: 1px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(1.7rem, 6vw, 2rem);
+        letter-spacing: -0.04em;
+      }
+
+      .intro {
+        margin: 9px 0 26px;
+        color: #716d80;
+        font-size: 0.98rem;
+      }
+
+      .links {
+        display: grid;
+        gap: 12px;
+      }
+
+      .social-link {
+        min-height: 54px;
+        padding: 0 18px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border: 1px solid #e8e4f0;
+        border-radius: 15px;
+        color: #302b43;
+        background: #fff;
+        font-weight: 650;
+        text-decoration: none;
+        transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+      }
+
+      .social-link:hover,
+      .social-link:focus-visible {
+        transform: translateY(-2px);
+        border-color: #b6a4ed;
+        box-shadow: 0 8px 18px rgba(71, 52, 126, 0.1);
+        outline: none;
+      }
+
+      .social-link span:last-child {
+        color: #8a839e;
+        font-size: 1.15rem;
+      }
+
+      .qr-section {
+        margin-top: 28px;
+        padding-top: 24px;
+        border-top: 1px solid #eeeaf5;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: 1rem;
+      }
+
+      .qr-help {
+        margin: 7px 0 14px;
+        color: #716d80;
+        font-size: 0.85rem;
+        line-height: 1.5;
+      }
+
+      #qr-code {
+        width: 180px;
+        height: 180px;
+        margin: 0 auto;
+        display: block;
+        border: 8px solid white;
+        border-radius: 12px;
+        box-shadow: 0 4px 18px rgba(39, 31, 68, 0.1);
+      }
+
+      #qr-status {
+        margin: 0;
+        color: #716d80;
+        font-size: 0.88rem;
+        line-height: 1.5;
+      }
+
+      .fine-print {
+        margin: 20px 0 0;
+        color: #918ca0;
+        font-size: 0.75rem;
+      }
+
+      @media (max-width: 380px) {
+        main {
+          padding: 30px 20px 24px;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="avatar" aria-hidden="true">KS</div>
+        <h1>Kanchi Store</h1>
+        <p class="intro">Find us on social media</p>
+      </header>
+
+      <nav class="links" aria-label="Social media links">
+        <a class="social-link" href="https://www.tiktok.com/@kanchi.offical" target="_blank" rel="noopener noreferrer">
+          <span>TikTok</span><span aria-hidden="true">↗</span>
+        </a>
+        <a class="social-link" href="https://www.instagram.com/kanchi.official_07/" target="_blank" rel="noopener noreferrer">
+          <span>Instagram</span><span aria-hidden="true">↗</span>
+        </a>
+        <a class="social-link" href="https://www.facebook.com/profile.php?id=100063542892281" target="_blank" rel="noopener noreferrer">
+          <span>Facebook</span><span aria-hidden="true">↗</span>
+        </a>
+        <a class="social-link" href="https://wa.me/9814389143" target="_blank" rel="noopener noreferrer">
+          <span>WhatsApp</span><span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+
+      <section class="qr-section" aria-labelledby="qr-title">
+        <h2 id="qr-title">Scan to find Kanchi Store</h2>
+        <p class="qr-help">Share this QR code so people can find all the links in one place.</p>
+        <img id="qr-code" src="qr-code.png" alt="QR code for Kanchi Store's social links page">
+        <p class="qr-help">This QR points to the GitHub Pages address for this repository.</p>
+      </section>
+
+      <p class="fine-print">TikTok, Instagram, Facebook, and WhatsApp links for Kanchi Store.</p>
+    </main>
+  </body>
+</html>
